@@ -32,7 +32,9 @@
 <img src="https://img.shields.io/badge/open_tools-for_neuroscience-1f6feb?style=flat-square" alt="Open tools" />
 </p>
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=kylemath&show_icons=true&theme=transparent&hide_border=true&title_color=667eea&icon_color=667eea&text_color=8b949e&bg_color=00000000" alt="GitHub stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kylemath&layout=compact&theme=transparent&hide_border=true&title_color=667eea&text_color=8b949e&bg_color=00000000" alt="Top languages" />
+![](https://github.com/kylemath/kylemath/blob/main/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/kylemath/kylemath/blob/main/generated/overview.svg#gh-light-mode-only)
+![](https://github.com/kylemath/kylemath/blob/main/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/kylemath/kylemath/blob/main/generated/languages.svg#gh-light-mode-only)
 
 </div>
