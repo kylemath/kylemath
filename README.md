@@ -1,12 +1,3 @@
-<div align="center">
-
-<img src="header.jpg" alt="Kyle Mathewson" width="100%" />
-
-### Associate Professor of Psychology and Neuroscience
-**University of Alberta** · Director, Attention Perception and Performance Lab
-
-<br/>
-
 <a href="https://kylemath.github.io/cursor-launcher/">
   <img src="https://img.shields.io/badge/Project_library-grid_&_feed-667eea?style=for-the-badge" alt="Project library" />
 </a>
