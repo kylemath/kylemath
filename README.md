@@ -18,63 +18,155 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/GraphColourDeductiveSolver"><img src="https://raw.githubusercontent.com/kylemath/GraphColourDeductiveSolver/main/screenshot.png" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/EEGFound"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/EEGFound"><b>EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models</b></a><br/>
+<sub>Empirical, psychometric, and white-box mechanistic audit…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/GraphColourDeductiveSolver"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/GraphColourDeductiveSolver"><b>Deductive Lean 4 Proof of the Four-Colour Theorem</b></a><br/>
-<sub>Deductive Lean 4 formalization of the Four-Colour Theorem on SimpleGraph via single-triangle…</sub>
+<sub>Deductive Lean 4 formalization of the Four-Colour Theorem…</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/homePage/"><img src="https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png" alt="homePage" /></a>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/homePage/"><img src="generated/thumbs/homePage.jpg" alt="homePage" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/homePage/"><b>homePage</b></a><br/>
 <sub>Main homepage for kylemathewson.com and helper scripts</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/platos_cave_sim/"><img src="https://raw.githubusercontent.com/kylemath/platos_cave_sim/main/screenshot.png" alt="Plato&#x27;s Cave Sim" /></a>
-<br/>
-<a href="https://kylemath.github.io/platos_cave_sim/"><b>Plato&#x27;s Cave Sim</b></a><br/>
-<sub>Multi-level computational epistemology and evolutionary civilization simulator with a retro…</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/kyProjects/"><img src="https://raw.githubusercontent.com/kylemath/kyProjects/main/screenshot.png" alt="kyProjects" /></a>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/kyProjects/"><img src="generated/thumbs/kyProjects.jpg" alt="kyProjects" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/kyProjects/"><b>kyProjects</b></a><br/>
-<sub>Local project launcher and public GitHub showcase with offline, private repo, IDE, and dev-s…</sub>
+<sub>Local project launcher and public GitHub showcase with of…</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/SoccerScores/"><img src="https://opengraph.githubassets.com/1/kylemath/SoccerScores" alt="SoccerScores" /></a>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/platos_cave_sim/"><img src="generated/thumbs/platos_cave_sim.jpg" alt="Plato&#x27;s Cave Sim" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/platos_cave_sim/"><b>Plato&#x27;s Cave Sim</b></a><br/>
+<sub>Multi-level computational epistemology and evolutionary c…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/SoccerScores/"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/SoccerScores/"><b>SoccerScores</b></a><br/>
 <sub>U15 Boys EMSA standings, refreshed Saturday evenings</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/Psych302-305-KyleMathewson/"><img src="https://opengraph.githubassets.com/1/kylemath/Psych302-305-KyleMathewson" alt="Psych302-305-KyleMathewson" /></a>
+</tr>
+<tr>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/Psych302-305-KyleMathewson/"><img src="generated/thumbs/Psych302-305-KyleMathewson.jpg" alt="Psych302-305-KyleMathewson" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/Psych302-305-KyleMathewson/"><b>Psych302-305-KyleMathewson</b></a><br/>
 <sub>Test</sub><br/><sub>🍴24</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/eegLearningRateMeta"><img src="https://raw.githubusercontent.com/kylemath/eegLearningRateMeta/main/screenshot.png" alt="EegLearningRateMeta" /></a>
+<td width="16%" valign="top">
+<a href="https://kylemath/github.io/sillyNosesAr"><img src="generated/thumbs/sillyNosesAR.jpg" alt="SillyNosesAR" width="140" /></a>
+<br/>
+<a href="https://kylemath/github.io/sillyNosesAr"><b>SillyNosesAR</b></a><br/>
+<sub>Try on silly noses and hats</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/eegLearningRateMeta"><img src="generated/thumbs/eegLearningRateMeta.jpg" alt="EegLearningRateMeta" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/eegLearningRateMeta"><b>EegLearningRateMeta</b></a><br/>
 <sub>eegLearningRate Metaanalysis</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/vision-modeling-course"><img src="https://opengraph.githubassets.com/1/kylemath/vision-modeling-course" alt="Vision Modeling Course" /></a>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/vision-modeling-course"><img src="generated/thumbs/vision-modeling-course.jpg" alt="Vision Modeling Course" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/vision-modeling-course"><b>Vision Modeling Course</b></a><br/>
 <sub>Vision Modeling Course</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/imwisaiswim/"><img src="https://raw.githubusercontent.com/kylemath/imwisaiswim/main/screenshot.png" alt="IMWISAISWIM: I Mean What I Say And I Say What I Mean" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/MusicVideoGen"><img src="generated/thumbs/MusicVideoGen.jpg" alt="Music Video Storyboard Studio" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/MusicVideoGen"><b>Music Video Storyboard Studio</b></a><br/>
+<sub>Local web studio for turning an audio track into a comple…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/IndependentResearchCourse"><img src="generated/thumbs/IndependentResearchCourse.jpg" alt="IndependentResearchCourse" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/IndependentResearchCourse"><b>IndependentResearchCourse</b></a><br/>
+<sub>Paperwork and details for independent research students</sub>
+</td>
+</tr>
+<tr>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/stroop/"><img src="generated/thumbs/stroop.jpg" alt="Stroop Test Stimulus Sheets" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/stroop/"><b>Stroop Test Stimulus Sheets</b></a><br/>
+<sub>Printable Stroop test stimulus sheet generator with timer…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/imwisaiswim/"><img src="generated/thumbs/imwisaiswim.jpg" alt="IMWISAISWIM: I Mean What I Say And I Say What I Mean" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/imwisaiswim/"><b>IMWISAISWIM: I Mean What I Say And I Say What I Mean</b></a><br/>
-<sub>A bidirectional philosophy-of-science evaluation framework and interactive audit workbench f…</sub>
+<sub>A bidirectional philosophy-of-science evaluation framewor…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/4Square/"><img src="generated/thumbs/4Square.jpg" alt="4Square" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/4Square/"><b>4Square</b></a><br/>
+<sub>Fill the Hole: a Kempe-swap puzzle game about the Four Co…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://eegedu.com/"><img src="generated/thumbs/EEGEdu.jpg" alt="EEGEdu" width="140" /></a>
+<br/>
+<a href="https://eegedu.com/"><b>EEGEdu</b></a><br/>
+<sub>An interactive website to learn about brain waves</sub><br/><sub>★207 · 🍴43</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/KyTunes"><img src="generated/thumbs/KyTunes.jpg" alt="MusicPlayer" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/KyTunes"><b>MusicPlayer</b></a><br/>
+<sub>A web based player of local mp3s</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/Brainimation/"><img src="generated/thumbs/Brainimation.jpg" alt="Brainimation" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/Brainimation/"><b>Brainimation</b></a><br/>
+<sub>Live code editor hooked to brainwaves</sub><br/><sub>🍴2</sub>
+</td>
+</tr>
+<tr>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/nehiyoMTB"><img src="generated/thumbs/nehiyoMTB.jpg" alt="NehiyoMTB Trail Signs" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/nehiyoMTB"><b>NehiyoMTB Trail Signs</b></a><br/>
+<sub>Nehiyawewin (Plains Cree) trail signs for Edmonton area m…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/dualsense-diagnostic-workbench/"><img src="generated/thumbs/dualsense-diagnostic-workbench.jpg" alt="DualSense 3D Diagnostic &amp; Calibration Workbench" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/dualsense-diagnostic-workbench/"><b>DualSense 3D Diagnostic &amp; Calibration Workbench</b></a><br/>
+<sub>Zero-install 3D Three.js + WebHID diagnostic workbench, p…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/magicGem/"><img src="generated/thumbs/magicGem.jpg" alt="Magic Gems: Geometry, Moments &amp; Mechanics of Magic Squares" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/magicGem/"><b>Magic Gems: Geometry, Moments &amp; Mechanics of Magic Squares</b></a><br/>
+<sub>Three-paper mathematical monograph, exact verification su…</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/EEGVideo"><img src="generated/thumbs/EEGVideo.jpg" alt="EEGVideo" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/EEGVideo"><b>EEGVideo</b></a><br/>
+<sub>Record EEG while watching a synced video</sub><br/><sub>🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/BrianGames"><img src="generated/thumbs/BrainGames.jpg" alt="BrainGames" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/BrianGames"><b>BrainGames</b></a><br/>
+<sub>Brains for your games</sub><br/><sub>🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/InterpretCognates"><img src="generated/thumbs/InterpretCognates.jpg" alt="InterpretCognates" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/InterpretCognates"><b>InterpretCognates</b></a><br/>
+<sub>Interpretability of Translational Invariants</sub>
 </td>
 </tr>
 </table>
@@ -83,63 +175,152 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/DeepEEG"><img src="https://opengraph.githubassets.com/1/kylemath/DeepEEG" alt="DeepEEG" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/DeepEEG"><img src="generated/thumbs/DeepEEG.jpg" alt="DeepEEG" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/DeepEEG"><b>DeepEEG</b></a><br/>
 <sub>Deep Learning with Tensor Flow for EEG MNE Epoch Objects</sub><br/><sub>★288 · 🍴62</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://eegedu.com/"><img src="https://raw.githubusercontent.com/kylemath/EEGEdu/master/screenshot.png" alt="EEGEdu" /></a>
+<td width="16%" valign="top">
+<a href="https://eegedu.com/"><img src="generated/thumbs/EEGEdu.jpg" alt="EEGEdu" width="140" /></a>
 <br/>
 <a href="https://eegedu.com/"><b>EEGEdu</b></a><br/>
 <sub>An interactive website to learn about brain waves</sub><br/><sub>★207 · 🍴43</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/cross_colour"><img src="https://opengraph.githubassets.com/1/kylemath/cross_colour" alt="cross_colour" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/cross_colour"><img src="generated/thumbs/cross_colour.jpg" alt="cross_colour" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/cross_colour"><b>cross_colour</b></a><br/>
-<sub>Overlay saturated crosshatch grid onto grayscale image for illusory colours</sub><br/><sub>★36 · 🍴4</sub>
+<sub>Overlay saturated crosshatch grid onto grayscale image fo…</sub><br/><sub>★36 · 🍴4</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/digitalClock"><img src="https://raw.githubusercontent.com/kylemath/digitalClock/main/screenshot.png" alt="digitalClock" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/digitalClock"><img src="generated/thumbs/digitalClock.jpg" alt="digitalClock" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/digitalClock"><b>digitalClock</b></a><br/>
 <sub>3d printed digital clock for esphome and homeassistant</sub><br/><sub>★19 · 🍴2</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/Muse_LSL_Environments"><img src="https://opengraph.githubassets.com/1/kylemath/Muse_LSL_Environments" alt="Muse_LSL_Environments" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/Muse_LSL_Environments"><img src="generated/thumbs/Muse_LSL_Environments.jpg" alt="Muse_LSL_Environments" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/Muse_LSL_Environments"><b>Muse_LSL_Environments</b></a><br/>
-<sub>A set of python environments for running MUSE LSL experiments, record data, visualize, and s…</sub><br/><sub>★6 · 🍴1</sub>
+<sub>A set of python environments for running MUSE LSL experim…</sub><br/><sub>★6 · 🍴1</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/TimeFreqWorkshop"><img src="https://opengraph.githubassets.com/1/kylemath/TimeFreqWorkshop" alt="TimeFreqWorkshop" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/TimeFreqWorkshop"><img src="generated/thumbs/TimeFreqWorkshop.jpg" alt="TimeFreqWorkshop" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/TimeFreqWorkshop"><b>TimeFreqWorkshop</b></a><br/>
 <sub>Presentation and code for time frequency workshop</sub><br/><sub>★5 · 🍴3</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/MoralWordEEG"><img src="https://opengraph.githubassets.com/1/kylemath/MoralWordEEG" alt="MoralWordEEG" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/MoralWordEEG"><img src="generated/thumbs/MoralWordEEG.jpg" alt="MoralWordEEG" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/MoralWordEEG"><b>MoralWordEEG</b></a><br/>
-<sub>Experiment, Materials, and Analysis code for Moral Word EEG project</sub><br/><sub>★5 · 🍴1</sub>
+<sub>Experiment, Materials, and Analysis code for Moral Word E…</sub><br/><sub>★5 · 🍴1</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/kylemath/pyoptical"><img src="https://opengraph.githubassets.com/1/kylemath/pyoptical" alt="pyoptical" /></a>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/pyoptical"><img src="generated/thumbs/pyoptical.jpg" alt="pyoptical" width="140" /></a>
 <br/>
 <a href="https://github.com/kylemath/pyoptical"><b>pyoptical</b></a><br/>
 <sub>Imagent optical imaging interface to MNE loading</sub><br/><sub>★4 · 🍴1</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kylemath.github.io/webcamHR/"><img src="https://opengraph.githubassets.com/1/kylemath/webcamHR" alt="webcamHR" /></a>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/webcamHR/"><img src="generated/thumbs/webcamHR.jpg" alt="webcamHR" width="140" /></a>
 <br/>
 <a href="https://kylemath.github.io/webcamHR/"><b>webcamHR</b></a><br/>
 <sub>P5.js webcam HR</sub><br/><sub>★4 · 🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/faceoff"><img src="generated/thumbs/faceoff.jpg" alt="faceoff" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/faceoff"><b>faceoff</b></a><br/>
+<sub>Latent GAN State Brain Surfing</sub><br/><sub>★4</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/MathewsonMatlabTools"><img src="generated/thumbs/MathewsonMatlabTools.jpg" alt="MathewsonMatlabTools" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/MathewsonMatlabTools"><b>MathewsonMatlabTools</b></a><br/>
+<sub>Toolbox of tricks, gadgets, gizmos, and automated emailers</sub><br/><sub>★3 · 🍴3</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/p5.eegedu/"><img src="generated/thumbs/p5.eegedu.jpg" alt="p5.eegedu" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/p5.eegedu/"><b>p5.eegedu</b></a><br/>
+<sub>A live coding environment in p5 which includes bluetooth…</sub><br/><sub>★2 · 🍴2</sub>
+</td>
+</tr>
+<tr>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/StoryTrees3/"><img src="generated/thumbs/StoryTrees3.jpg" alt="StoryTrees3" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/StoryTrees3/"><b>StoryTrees3</b></a><br/>
+<sub>Story Trees 3 - RAVEN</sub><br/><sub>★2 · 🍴2</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/WhisperingPines/"><img src="generated/thumbs/WhisperingPines.jpg" alt="WhisperingPines" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/WhisperingPines/"><b>WhisperingPines</b></a><br/>
+<sub>Webcam Responsive AudioVisual Art</sub><br/><sub>★2 · 🍴2</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/cantillate/"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/cantillate/"><b>Cantillate</b></a><br/>
+<sub>Cantillation practice for torah reading</sub><br/><sub>★2 · 🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/NumberBlocks"><img src="generated/thumbs/NumberBlocks.jpg" alt="NumberBlocks" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/NumberBlocks"><b>NumberBlocks</b></a><br/>
+<sub>Number blocks educations kids game</sub><br/><sub>★2 · 🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/pyERP"><img src="generated/thumbs/pyERP.jpg" alt="pyERP" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/pyERP"><b>pyERP</b></a><br/>
+<sub>python ERP framework using MNE structures</sub><br/><sub>★2 · 🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/nomad"><img src="generated/thumbs/nomad.jpg" alt="nomad" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/nomad"><b>nomad</b></a><br/>
+<sub>Near-infrared Optical Montage Automated Design</sub><br/><sub>★2 · 🍴1</sub>
+</td>
+</tr>
+<tr>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/p5.eegedu.art"><img src="generated/thumbs/p5.eegedu.art.jpg" alt="p5.eegedu.art" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/p5.eegedu.art"><b>p5.eegedu.art</b></a><br/><sub>★1 · 🍴2</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/StoryTrees2"><img src="generated/thumbs/StoryTrees2.jpg" alt="StoryTrees2" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/StoryTrees2"><b>StoryTrees2</b></a><br/><sub>★1 · 🍴2</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/Mathewson2009"><img src="generated/thumbs/Mathewson2009.jpg" alt="Mathewson2009" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/Mathewson2009"><b>Mathewson2009</b></a><br/>
+<sub>Phase analysis from Mathewson 2009</sub><br/><sub>★1 · 🍴2</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://kylemath.github.io/microgptJS"><img src="generated/thumbs/microgptJS.jpg" alt="MicrogptJS" width="140" /></a>
+<br/>
+<a href="https://kylemath.github.io/microgptJS"><b>MicrogptJS</b></a><br/>
+<sub>A web demo of a js port of microgpt</sub><br/><sub>★1 · 🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://soccersim.up.railway.app"><img src="generated/thumbs/soccerSim.jpg" alt="SoccerSim" width="140" /></a>
+<br/>
+<a href="https://soccersim.up.railway.app"><b>SoccerSim</b></a><br/>
+<sub>Soccer simulator to find optimal positions given random v…</sub><br/><sub>★1 · 🍴1</sub>
+</td>
+<td width="16%" valign="top">
+<a href="https://github.com/kylemath/matlab_video_hr"><img src="generated/thumbs/matlab_video_hr.jpg" alt="matlab_video_hr" width="140" /></a>
+<br/>
+<a href="https://github.com/kylemath/matlab_video_hr"><b>matlab_video_hr</b></a><br/><sub>★1 · 🍴1</sub>
 </td>
 </tr>
 </table>

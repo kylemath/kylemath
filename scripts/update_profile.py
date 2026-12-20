@@ -5,20 +5,29 @@ from __future__ import annotations
 
 import datetime as dt
 import html
+import io
 import json
 import math
 import os
+import re
 import subprocess
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from PIL import Image, ImageOps
+
 USERNAME = "kylemath"
 DISPLAY_NAME = "Kyle Mathewson"
 ROOT = Path(__file__).resolve().parent.parent
 README_PATH = ROOT / "README.md"
 GENERATED_DIR = ROOT / "generated"
+THUMBS_DIR = GENERATED_DIR / "thumbs"
+THUMB_SIZE = (480, 270)
+GRID_COLS = 6
+GRID_ROWS = 4
+GRID_LIMIT = GRID_COLS * GRID_ROWS
 
 LANGUAGE_COLORS = {
     "Python": "#3572A5",
@@ -138,6 +147,36 @@ def fetch_public_repos(token: str) -> list[dict]:
     return repos
 
 
+def make_cropped_thumbnail(repo_name: str, image_url: str) -> str:
+    """Download image_url and center-crop to uniform THUMB_SIZE in generated/thumbs/."""
+    THUMBS_DIR.mkdir(parents=True, exist_ok=True)
+    safe_name = re.sub(r"[^A-Za-z0-9._-]", "_", repo_name)
+    out_path = THUMBS_DIR / f"{safe_name}.jpg"
+    req = urllib.request.Request(image_url, headers={"User-Agent": "kylemath-profile-updater"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            raw = resp.read()
+        with Image.open(io.BytesIO(raw)) as img:
+            if img.mode in ("RGBA", "LA", "P"):
+                bg = Image.new("RGB", img.size, (13, 17, 23))
+                rgba = img.convert("RGBA")
+                bg.paste(rgba, mask=rgba.split()[-1])
+                img = bg
+            else:
+                img = img.convert("RGB")
+            cropped = ImageOps.fit(
+                img,
+                THUMB_SIZE,
+                method=Image.Resampling.LANCZOS,
+                centering=(0.5, 0.35),
+            )
+            cropped.save(out_path, format="JPEG", quality=85, optimize=True)
+        return f"generated/thumbs/{safe_name}.jpg"
+    except Exception as exc:
+        print(f"Warning: failed to crop thumbnail for {repo_name} ({image_url}): {exc}")
+        return image_url
+
+
 def enrich_repo(repo: dict) -> dict:
     name = repo["name"]
     branch = repo.get("default_branch") or "main"
@@ -146,8 +185,8 @@ def enrich_repo(repo: dict) -> dict:
 
     title = (catalogue.get("title") or name).strip()
     desc = (catalogue.get("oneLiner") or repo.get("description") or "").strip()
-    if len(desc) > 95:
-        desc = desc[:92].rstrip() + "…"
+    if len(desc) > 60:
+        desc = desc[:57].rstrip() + "…"
 
     # Pick best public link
     link = ""
@@ -179,12 +218,14 @@ def enrich_repo(repo: dict) -> dict:
             image_url = cand
             break
 
+    thumb_url = make_cropped_thumbnail(name, image_url)
+
     return {
         "name": name,
         "title": title,
         "description": desc,
         "link": link,
-        "image_url": image_url,
+        "image_url": thumb_url,
         "stars": int(repo.get("stargazers_count") or 0),
         "forks": int(repo.get("forks_count") or 0),
         "pushed_at": repo.get("pushed_at") or "",
@@ -227,8 +268,9 @@ def score_recent_repo(repo: dict, token: str, now: dt.datetime) -> float:
 
 def render_grid(items: list[dict]) -> str:
     rows = []
-    for i in range(0, len(items), 3):
-        chunk = items[i : i + 3]
+    col_width = f"{100 // GRID_COLS}%"
+    for i in range(0, len(items), GRID_COLS):
+        chunk = items[i : i + GRID_COLS]
         cells = []
         for item in chunk:
             link = html.escape(item["link"], quote=True)
@@ -243,8 +285,8 @@ def render_grid(items: list[dict]) -> str:
             stats_html = f"<br/><sub>{' · '.join(stats_parts)}</sub>" if stats_parts else ""
             desc_html = f"<br/>\n<sub>{desc}</sub>" if desc else ""
             cells.append(
-                f'<td width="33%" valign="top">\n'
-                f'<a href="{link}"><img src="{img}" alt="{title}" /></a>\n'
+                f'<td width="{col_width}" valign="top">\n'
+                f'<a href="{link}"><img src="{img}" alt="{title}" width="140" /></a>\n'
                 f"<br/>\n"
                 f'<a href="{link}"><b>{title}</b></a>{desc_html}{stats_html}\n'
                 f"</td>"
@@ -676,13 +718,13 @@ def main() -> None:
     repos = fetch_public_repos(token)
     print(f"Found {len(repos)} public non-fork repositories.")
 
-    # Recent: score top 25 most recently pushed
-    recent_candidates = repos[:25]
+    # Recent: score top 40 most recently pushed
+    recent_candidates = repos[:40]
     scored = [(score_recent_repo(r, token, now), r) for r in recent_candidates]
     scored.sort(key=lambda x: x[0], reverse=True)
-    top_recent = [enrich_repo(r) for _, r in scored[:9]]
+    top_recent = [enrich_repo(r) for _, r in scored[:GRID_LIMIT]]
 
-    # Most starred: top 9 by stars, forks, pushed_at
+    # Most starred: top GRID_LIMIT by stars, forks, pushed_at
     starred_sorted = sorted(
         repos,
         key=lambda r: (
@@ -692,7 +734,18 @@ def main() -> None:
         ),
         reverse=True,
     )
-    top_starred = [enrich_repo(r) for r in starred_sorted[:9]]
+    top_starred = [enrich_repo(r) for r in starred_sorted[:GRID_LIMIT]]
+
+    # Remove stale thumbnails no longer referenced
+    active_thumbs = {
+        Path(item["image_url"]).name
+        for item in (*top_recent, *top_starred)
+        if item["image_url"].startswith("generated/thumbs/")
+    }
+    if THUMBS_DIR.exists():
+        for existing in THUMBS_DIR.iterdir():
+            if existing.is_file() and existing.name not in active_thumbs:
+                existing.unlink()
 
     print("Writing README.md...")
     README_PATH.write_text(render_readme(top_recent, top_starred), encoding="utf-8")
