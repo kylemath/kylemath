@@ -369,7 +369,7 @@ def render_readme(recent_items: list[dict], starred_items: list[dict]) -> str:
     starred_table = render_grid(starred_items)
     return f"""<div align="center">
 
-<a href="https://kylemath.github.io/cursor-launcher/">
+<a href="https://kylemath.github.io/kyProjects/">
   <img src="https://img.shields.io/badge/Project_library-grid_&_feed-667eea?style=for-the-badge" alt="Project library" />
 </a>
 &nbsp;
@@ -383,7 +383,7 @@ def render_readme(recent_items: list[dict], starred_items: list[dict]) -> str:
 
 </div>
 
-Recent public work, ranked by recent activity. Full grid and feed: **[Project library](https://kylemath.github.io/cursor-launcher/)**.
+Recent public work, ranked by recent activity. Full grid and feed: **[Project library](https://kylemath.github.io/kyProjects/)**.
 
 {recent_table}
 

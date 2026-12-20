@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://kylemath.github.io/cursor-launcher/">
+<a href="https://kylemath.github.io/kyProjects/">
   <img src="https://img.shields.io/badge/Project_library-grid_&_feed-667eea?style=for-the-badge" alt="Project library" />
 </a>
 &nbsp;
@@ -14,7 +14,7 @@
 
 </div>
 
-Recent public work, ranked by recent activity. Full grid and feed: **[Project library](https://kylemath.github.io/cursor-launcher/)**.
+Recent public work, ranked by recent activity. Full grid and feed: **[Project library](https://kylemath.github.io/kyProjects/)**.
 
 <p align="center">
 <a href="https://github.com/kylemath/EEGFound" title="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models — Empirical, psychometric, and white-box mechanistic audit…"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="136" /></a>
