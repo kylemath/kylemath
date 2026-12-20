@@ -16,7 +16,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 USERNAME = "kylemath"
 DISPLAY_NAME = "Kyle Mathewson"
@@ -147,8 +147,40 @@ def fetch_public_repos(token: str) -> list[dict]:
     return repos
 
 
-def make_cropped_thumbnail(repo_name: str, image_url: str) -> str:
-    """Download image_url and center-crop to uniform THUMB_SIZE in generated/thumbs/."""
+FONT_CANDIDATES = (
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "/System/Library/Fonts/Helvetica.ttc",
+)
+
+
+def load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
+    for path in FONT_CANDIDATES:
+        if os.path.exists(path):
+            try:
+                return ImageFont.truetype(path, size)
+            except Exception:
+                continue
+    return ImageFont.load_default()
+
+
+def short_card_title(title: str) -> str:
+    clean = title.strip()
+    if len(clean) > 24 and ":" in clean:
+        clean = clean.split(":", 1)[0].strip()
+    if len(clean) > 26:
+        clean = clean[:23].rstrip() + "…"
+    return clean
+
+
+def make_cropped_thumbnail(
+    repo_name: str,
+    image_url: str,
+    title: str,
+    stars: int = 0,
+) -> str:
+    """Download image_url, crop to THUMB_SIZE, and bake a clean title bar onto the bottom."""
     THUMBS_DIR.mkdir(parents=True, exist_ok=True)
     safe_name = re.sub(r"[^A-Za-z0-9._-]", "_", repo_name)
     out_path = THUMBS_DIR / f"{safe_name}.jpg"
@@ -169,8 +201,52 @@ def make_cropped_thumbnail(repo_name: str, image_url: str) -> str:
                 THUMB_SIZE,
                 method=Image.Resampling.LANCZOS,
                 centering=(0.5, 0.35),
+            ).convert("RGBA")
+
+            w, h = cropped.size
+            bar_h = 54
+            overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            draw = ImageDraw.Draw(overlay)
+            # Dark translucent caption bar + subtle divider & outer frame
+            draw.rectangle([(0, h - bar_h), (w, h)], fill=(13, 17, 23, 218))
+            draw.line([(0, h - bar_h), (w, h - bar_h)], fill=(255, 255, 255, 38), width=1)
+            draw.rectangle([(0, 0), (w - 1, h - 1)], outline=(128, 128, 128, 70), width=2)
+
+            font_title = load_font(22)
+            font_star = load_font(19)
+            label = short_card_title(title)
+            star_text = f"★ {stars}" if stars > 0 else ""
+
+            pad_x = 14
+            right_reserve = 0
+            if star_text:
+                sbox = draw.textbbox((0, 0), star_text, font=font_star)
+                sw, sh = sbox[2] - sbox[0], sbox[3] - sbox[1]
+                right_reserve = sw + 14
+                draw.text(
+                    (w - pad_x - sw, h - bar_h + (bar_h - sh) // 2 - 2),
+                    star_text,
+                    font=font_star,
+                    fill=(245, 197, 66, 255),
+                )
+
+            max_title_w = w - 2 * pad_x - right_reserve
+            while len(label) > 6:
+                tbox = draw.textbbox((0, 0), label, font=font_title)
+                if (tbox[2] - tbox[0]) <= max_title_w:
+                    break
+                label = label[:-2].rstrip() + "…"
+            tbox = draw.textbbox((0, 0), label, font=font_title)
+            th = tbox[3] - tbox[1]
+            draw.text(
+                (pad_x, h - bar_h + (bar_h - th) // 2 - 2),
+                label,
+                font=font_title,
+                fill=(240, 246, 252, 255),
             )
-            cropped.save(out_path, format="JPEG", quality=85, optimize=True)
+
+            composed = Image.alpha_composite(cropped, overlay).convert("RGB")
+            composed.save(out_path, format="JPEG", quality=86, optimize=True)
         return f"generated/thumbs/{safe_name}.jpg"
     except Exception as exc:
         print(f"Warning: failed to crop thumbnail for {repo_name} ({image_url}): {exc}")
@@ -218,7 +294,9 @@ def enrich_repo(repo: dict) -> dict:
             image_url = cand
             break
 
-    thumb_url = make_cropped_thumbnail(name, image_url)
+    stars = int(repo.get("stargazers_count") or 0)
+    forks = int(repo.get("forks_count") or 0)
+    thumb_url = make_cropped_thumbnail(name, image_url, title, stars=stars)
 
     return {
         "name": name,
@@ -226,8 +304,8 @@ def enrich_repo(repo: dict) -> dict:
         "description": desc,
         "link": link,
         "image_url": thumb_url,
-        "stars": int(repo.get("stargazers_count") or 0),
-        "forks": int(repo.get("forks_count") or 0),
+        "stars": stars,
+        "forks": forks,
         "pushed_at": repo.get("pushed_at") or "",
         "default_branch": branch,
     }
@@ -267,32 +345,24 @@ def score_recent_repo(repo: dict, token: str, now: dt.datetime) -> float:
 
 
 def render_grid(items: list[dict]) -> str:
-    rows = []
-    col_width = f"{100 // GRID_COLS}%"
-    for i in range(0, len(items), GRID_COLS):
-        chunk = items[i : i + GRID_COLS]
-        cells = []
-        for item in chunk:
-            link = html.escape(item["link"], quote=True)
-            img = html.escape(item["image_url"], quote=True)
-            title = html.escape(item["title"])
-            desc = html.escape(item["description"])
-            stats_parts = []
-            if item["stars"] > 0:
-                stats_parts.append(f"★{item['stars']}")
-            if item["forks"] > 0:
-                stats_parts.append(f"🍴{item['forks']}")
-            stats_html = f"<br/><sub>{' · '.join(stats_parts)}</sub>" if stats_parts else ""
-            desc_html = f"<br/>\n<sub>{desc}</sub>" if desc else ""
-            cells.append(
-                f'<td width="{col_width}" valign="top">\n'
-                f'<a href="{link}"><img src="{img}" alt="{title}" width="140" /></a>\n'
-                f"<br/>\n"
-                f'<a href="{link}"><b>{title}</b></a>{desc_html}{stats_html}\n'
-                f"</td>"
-            )
-        rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+    """Render responsive wrapping inline cards (no <table>, zero horizontal scroll on mobile)."""
+    cards = []
+    for item in items:
+        link = html.escape(item["link"], quote=True)
+        img = html.escape(item["image_url"], quote=True)
+        alt = html.escape(item["title"], quote=True)
+        tooltip_parts = [item["title"]]
+        if item["description"]:
+            tooltip_parts.append(item["description"])
+        if item["stars"] > 0:
+            tooltip_parts.append(f"★{item['stars']}")
+        tooltip = html.escape(" — ".join(tooltip_parts), quote=True)
+        cards.append(
+            f'<a href="{link}" title="{tooltip}">'
+            f'<img src="{img}" alt="{alt}" width="136" />'
+            f"</a>"
+        )
+    return '<p align="center">\n' + "\n".join(cards) + "\n</p>"
 
 
 def render_readme(recent_items: list[dict], starred_items: list[dict]) -> str:
