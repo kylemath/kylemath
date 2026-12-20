@@ -18,29 +18,29 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 
 <p align="center">
 <a href="https://github.com/kylemath/EEGFound" title="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models — Empirical, psychometric, and white-box mechanistic audit…"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="136" /></a>
-<a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem…"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://kylemath.github.io/homePage/" title="homePage — Main homepage for kylemathewson.com and helper scripts"><img src="generated/thumbs/homePage.jpg" alt="homePage" width="136" /></a>
-<a href="https://kylemath.github.io/kyProjects/" title="kyProjects — Local project launcher and public GitHub showcase with of…"><img src="generated/thumbs/kyProjects.jpg" alt="kyProjects" width="136" /></a>
-<a href="http://kylemath.github.io/quickNotes/" title="QuickNotes — Quick note taking"><img src="generated/thumbs/quickNotes.jpg" alt="QuickNotes" width="136" /></a>
+<a href="https://kylemath.github.io/SoccerScores/" title="SoccerScores — U15 Boys EMSA standings, refreshed Saturday evenings"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="136" /></a>
+<a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem… — ★1"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://kylemath.github.io/nehiyoMTB" title="NehiyoMTB Trail Signs — Nehiyawewin (Plains Cree) trail signs for Edmonton area m…"><img src="generated/thumbs/nehiyoMTB.jpg" alt="NehiyoMTB Trail Signs" width="136" /></a>
+<a href="https://kylemath.github.io/kyProjects/" title="kyProjects — Local project launcher and public GitHub showcase with of…"><img src="generated/thumbs/kyProjects.jpg" alt="kyProjects" width="136" /></a>
+<a href="https://kylemath.github.io/Brainimation/" title="Brainimation — Live code editor hooked to brainwaves"><img src="generated/thumbs/Brainimation.jpg" alt="Brainimation" width="136" /></a>
+<a href="http://kylemath.github.io/quickNotes/" title="QuickNotes — Quick note taking"><img src="generated/thumbs/quickNotes.jpg" alt="QuickNotes" width="136" /></a>
 <a href="https://github.com/kylemath/MuseChromeExtension" title="Muse S Athena — Brain &amp; Computer-Use Sync Chrome Extension — Manifest V3 Chrome Extension that synchronizes Muse S Ath…"><img src="generated/thumbs/MuseChromeExtension.jpg" alt="Muse S Athena — Brain &amp; Computer-Use Sync Chrome Extension" width="136" /></a>
 <a href="https://kylemath.github.io/platos_cave_sim/" title="Plato&#x27;s Cave Sim — Multi-level computational epistemology and evolutionary c…"><img src="generated/thumbs/platos_cave_sim.jpg" alt="Plato&#x27;s Cave Sim" width="136" /></a>
-<a href="https://kylemath.github.io/SoccerScores/" title="SoccerScores — U15 Boys EMSA standings, refreshed Saturday evenings"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="136" /></a>
 <a href="https://kylemath.github.io/Psych302-305-KyleMathewson/" title="Psych302-305-KyleMathewson — Test"><img src="generated/thumbs/Psych302-305-KyleMathewson.jpg" alt="Psych302-305-KyleMathewson" width="136" /></a>
+<a href="https://eegedu.com/" title="EEGEdu — An interactive website to learn about brain waves — ★207"><img src="generated/thumbs/EEGEdu.jpg" alt="EEGEdu" width="136" /></a>
+<a href="https://kylemath.github.io/voice2print" title="Voice2print — An AI-assisted parametric 3D modeling project that uses v… — ★1"><img src="generated/thumbs/voice2print.jpg" alt="Voice2print" width="136" /></a>
 <a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★2"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
 <a href="https://github.com/kylemath/EEGVideo" title="EEGVideo — Record EEG while watching a synced video"><img src="generated/thumbs/EEGVideo.jpg" alt="EEGVideo" width="136" /></a>
 <a href="https://kylemath/github.io/sillyNosesAr" title="SillyNosesAR — Try on silly noses and hats"><img src="generated/thumbs/sillyNosesAR.jpg" alt="SillyNosesAR" width="136" /></a>
 <a href="https://github.com/kylemath/eegLearningRateMeta" title="EegLearningRateMeta — eegLearningRate Metaanalysis"><img src="generated/thumbs/eegLearningRateMeta.jpg" alt="EegLearningRateMeta" width="136" /></a>
 <a href="https://kylemath.github.io/vision-modeling-course" title="Vision Modeling Course — Vision Modeling Course"><img src="generated/thumbs/vision-modeling-course.jpg" alt="Vision Modeling Course" width="136" /></a>
 <a href="https://kylemath.github.io/FreethrowEEG" title="Free Throw Eeg — This program records your brain activity while shooting f…"><img src="generated/thumbs/FreethrowEEG.jpg" alt="Free Throw Eeg" width="136" /></a>
-<a href="https://kylemath.github.io/voice2print" title="Voice2print — An AI-assisted parametric 3D modeling project that uses v… — ★1"><img src="generated/thumbs/voice2print.jpg" alt="Voice2print" width="136" /></a>
 <a href="https://github.com/kylemath/MusicVideoGen" title="Music Video Storyboard Studio — Local web studio for turning an audio track into a comple…"><img src="generated/thumbs/MusicVideoGen.jpg" alt="Music Video Storyboard Studio" width="136" /></a>
 <a href="https://github.com/kylemath/IndependentResearchCourse" title="IndependentResearchCourse — Paperwork and details for independent research students"><img src="generated/thumbs/IndependentResearchCourse.jpg" alt="IndependentResearchCourse" width="136" /></a>
 <a href="https://kylemath.github.io/stroop/" title="Stroop Test Stimulus Sheets — Printable Stroop test stimulus sheet generator with timer…"><img src="generated/thumbs/stroop.jpg" alt="Stroop Test Stimulus Sheets" width="136" /></a>
 <a href="https://kylemath.github.io/imwisaiswim/" title="IMWISAISWIM: I Mean What I Say And I Say What I Mean — A bidirectional philosophy-of-science evaluation framewor…"><img src="generated/thumbs/imwisaiswim.jpg" alt="IMWISAISWIM: I Mean What I Say And I Say What I Mean" width="136" /></a>
 <a href="https://kylemath.github.io/4Square/" title="4Square — Fill the Hole: a Kempe-swap puzzle game about the Four Co…"><img src="generated/thumbs/4Square.jpg" alt="4Square" width="136" /></a>
-<a href="https://kylemath.github.io/NOMADjs/" title="NOMADjs — NOMADjs - Optical Imaging optode assigning app"><img src="generated/thumbs/NOMADjs.jpg" alt="NOMADjs" width="136" /></a>
-<a href="https://eegedu.com/" title="EEGEdu — An interactive website to learn about brain waves — ★207"><img src="generated/thumbs/EEGEdu.jpg" alt="EEGEdu" width="136" /></a>
 </p>
 
 ### Most starred
