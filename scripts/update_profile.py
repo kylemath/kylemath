@@ -177,10 +177,9 @@ def short_card_title(title: str) -> str:
 def make_cropped_thumbnail(
     repo_name: str,
     image_url: str,
-    title: str,
     stars: int = 0,
 ) -> str:
-    """Download image_url, crop to THUMB_SIZE, and bake a clean title bar onto the bottom."""
+    """Download image_url, crop to THUMB_SIZE, and add a clean repo-name footer below it."""
     THUMBS_DIR.mkdir(parents=True, exist_ok=True)
     safe_name = re.sub(r"[^A-Za-z0-9._-]", "_", repo_name)
     out_path = THUMBS_DIR / f"{safe_name}.jpg"
@@ -201,20 +200,21 @@ def make_cropped_thumbnail(
                 THUMB_SIZE,
                 method=Image.Resampling.LANCZOS,
                 centering=(0.5, 0.35),
-            ).convert("RGBA")
+            )
 
             w, h = cropped.size
-            bar_h = 54
-            overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-            draw = ImageDraw.Draw(overlay)
-            # Dark translucent caption bar + subtle divider & outer frame
-            draw.rectangle([(0, h - bar_h), (w, h)], fill=(13, 17, 23, 218))
-            draw.line([(0, h - bar_h), (w, h - bar_h)], fill=(255, 255, 255, 38), width=1)
-            draw.rectangle([(0, 0), (w - 1, h - 1)], outline=(128, 128, 128, 70), width=2)
+            footer_h = 56
+            card = Image.new("RGB", (w, h + footer_h), (22, 27, 34))
+            card.paste(cropped, (0, 0))
+
+            draw = ImageDraw.Draw(card)
+            # Subtle divider between screenshot and footer + outer border
+            draw.line([(0, h), (w, h)], fill=(48, 54, 61), width=2)
+            draw.rectangle([(0, 0), (w - 1, h + footer_h - 1)], outline=(48, 54, 61), width=2)
 
             font_title = load_font(22)
             font_star = load_font(19)
-            label = short_card_title(title)
+            label = repo_name.strip()
             star_text = f"★ {stars}" if stars > 0 else ""
 
             pad_x = 14
@@ -224,10 +224,10 @@ def make_cropped_thumbnail(
                 sw, sh = sbox[2] - sbox[0], sbox[3] - sbox[1]
                 right_reserve = sw + 14
                 draw.text(
-                    (w - pad_x - sw, h - bar_h + (bar_h - sh) // 2 - 2),
+                    (w - pad_x - sw, h + (footer_h - sh) // 2 - 2),
                     star_text,
                     font=font_star,
-                    fill=(245, 197, 66, 255),
+                    fill=(245, 197, 66),
                 )
 
             max_title_w = w - 2 * pad_x - right_reserve
@@ -239,14 +239,13 @@ def make_cropped_thumbnail(
             tbox = draw.textbbox((0, 0), label, font=font_title)
             th = tbox[3] - tbox[1]
             draw.text(
-                (pad_x, h - bar_h + (bar_h - th) // 2 - 2),
+                (pad_x, h + (footer_h - th) // 2 - 2),
                 label,
                 font=font_title,
-                fill=(240, 246, 252, 255),
+                fill=(240, 246, 252),
             )
 
-            composed = Image.alpha_composite(cropped, overlay).convert("RGB")
-            composed.save(out_path, format="JPEG", quality=86, optimize=True)
+            card.save(out_path, format="JPEG", quality=86, optimize=True)
         return f"generated/thumbs/{safe_name}.jpg"
     except Exception as exc:
         print(f"Warning: failed to crop thumbnail for {repo_name} ({image_url}): {exc}")
@@ -296,7 +295,7 @@ def enrich_repo(repo: dict) -> dict:
 
     stars = int(repo.get("stargazers_count") or 0)
     forks = int(repo.get("forks_count") or 0)
-    thumb_url = make_cropped_thumbnail(name, image_url, title, stars=stars)
+    thumb_url = make_cropped_thumbnail(name, image_url, stars=stars)
 
     return {
         "name": name,
