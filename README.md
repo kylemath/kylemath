@@ -17,20 +17,20 @@
 Recent public work, ranked by recent activity. Full grid and feed: **[Project library](https://kylemath.github.io/kyProjects/)**.
 
 <p align="center">
-<a href="https://github.com/kylemath/EEGFound" title="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models — Empirical, psychometric, and white-box mechanistic audit…"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="136" /></a>
 <a href="https://kylemath.github.io/homePage/" title="homePage — Main homepage for kylemathewson.com and helper scripts"><img src="generated/thumbs/homePage.jpg" alt="homePage" width="136" /></a>
+<a href="https://github.com/kylemath/EEGFound" title="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models — Empirical, psychometric, and white-box mechanistic audit…"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="136" /></a>
 <a href="https://kylemath.github.io/SoccerScores/" title="SoccerScores — U15 Boys EMSA standings, refreshed Saturday evenings"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="136" /></a>
 <a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem… — ★1"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://kylemath.github.io/nehiyoMTB" title="NehiyoMTB Trail Signs — Nehiyawewin (Plains Cree) trail signs for Edmonton area m…"><img src="generated/thumbs/nehiyoMTB.jpg" alt="NehiyoMTB Trail Signs" width="136" /></a>
 <a href="https://kylemath.github.io/kyProjects/" title="kyProjects — Local project launcher and public GitHub showcase with of…"><img src="generated/thumbs/kyProjects.jpg" alt="kyProjects" width="136" /></a>
-<a href="https://kylemath.github.io/Brainimation/" title="Brainimation — Live code editor hooked to brainwaves"><img src="generated/thumbs/Brainimation.jpg" alt="Brainimation" width="136" /></a>
 <a href="http://kylemath.github.io/quickNotes/" title="QuickNotes — Quick note taking"><img src="generated/thumbs/quickNotes.jpg" alt="QuickNotes" width="136" /></a>
 <a href="https://github.com/kylemath/MuseChromeExtension" title="Muse S Athena — Brain &amp; Computer-Use Sync Chrome Extension — Manifest V3 Chrome Extension that synchronizes Muse S Ath…"><img src="generated/thumbs/MuseChromeExtension.jpg" alt="Muse S Athena — Brain &amp; Computer-Use Sync Chrome Extension" width="136" /></a>
 <a href="https://kylemath.github.io/platos_cave_sim/" title="Plato&#x27;s Cave Sim — Multi-level computational epistemology and evolutionary c…"><img src="generated/thumbs/platos_cave_sim.jpg" alt="Plato&#x27;s Cave Sim" width="136" /></a>
 <a href="https://kylemath.github.io/Psych302-305-KyleMathewson/" title="Psych302-305-KyleMathewson — Test"><img src="generated/thumbs/Psych302-305-KyleMathewson.jpg" alt="Psych302-305-KyleMathewson" width="136" /></a>
+<a href="https://kylemath.github.io/Brainimation/" title="Brainimation — Live code editor hooked to brainwaves"><img src="generated/thumbs/Brainimation.jpg" alt="Brainimation" width="136" /></a>
 <a href="https://eegedu.com/" title="EEGEdu — An interactive website to learn about brain waves — ★207"><img src="generated/thumbs/EEGEdu.jpg" alt="EEGEdu" width="136" /></a>
 <a href="https://kylemath.github.io/voice2print" title="Voice2print — An AI-assisted parametric 3D modeling project that uses v… — ★1"><img src="generated/thumbs/voice2print.jpg" alt="Voice2print" width="136" /></a>
-<a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★2"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
+<a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★3"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
 <a href="https://github.com/kylemath/EEGVideo" title="EEGVideo — Record EEG while watching a synced video"><img src="generated/thumbs/EEGVideo.jpg" alt="EEGVideo" width="136" /></a>
 <a href="https://kylemath/github.io/sillyNosesAr" title="SillyNosesAR — Try on silly noses and hats"><img src="generated/thumbs/sillyNosesAR.jpg" alt="SillyNosesAR" width="136" /></a>
 <a href="https://github.com/kylemath/eegLearningRateMeta" title="EegLearningRateMeta — eegLearningRate Metaanalysis"><img src="generated/thumbs/eegLearningRateMeta.jpg" alt="EegLearningRateMeta" width="136" /></a>
@@ -57,10 +57,10 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 <a href="https://kylemath.github.io/webcamHR/" title="webcamHR — P5.js webcam HR — ★4"><img src="generated/thumbs/webcamHR.jpg" alt="webcamHR" width="136" /></a>
 <a href="https://github.com/kylemath/faceoff" title="faceoff — Latent GAN State Brain Surfing — ★4"><img src="generated/thumbs/faceoff.jpg" alt="faceoff" width="136" /></a>
 <a href="https://github.com/kylemath/MathewsonMatlabTools" title="MathewsonMatlabTools — Toolbox of tricks, gadgets, gizmos, and automated emailers — ★3"><img src="generated/thumbs/MathewsonMatlabTools.jpg" alt="MathewsonMatlabTools" width="136" /></a>
+<a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★3"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
 <a href="https://kylemath.github.io/p5.eegedu/" title="p5.eegedu — A live coding environment in p5 which includes bluetooth… — ★2"><img src="generated/thumbs/p5.eegedu.jpg" alt="p5.eegedu" width="136" /></a>
 <a href="https://kylemath.github.io/StoryTrees3/" title="StoryTrees3 — Story Trees 3 - RAVEN — ★2"><img src="generated/thumbs/StoryTrees3.jpg" alt="StoryTrees3" width="136" /></a>
 <a href="https://kylemath.github.io/WhisperingPines/" title="WhisperingPines — Webcam Responsive AudioVisual Art — ★2"><img src="generated/thumbs/WhisperingPines.jpg" alt="WhisperingPines" width="136" /></a>
-<a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★2"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
 <a href="https://kylemath.github.io/NumberBlocks" title="NumberBlocks — Number blocks educations kids game — ★2"><img src="generated/thumbs/NumberBlocks.jpg" alt="NumberBlocks" width="136" /></a>
 <a href="https://github.com/kylemath/pyERP" title="pyERP — python ERP framework using MNE structures — ★2"><img src="generated/thumbs/pyERP.jpg" alt="pyERP" width="136" /></a>
 <a href="https://github.com/kylemath/nomad" title="nomad — Near-infrared Optical Montage Automated Design — ★2"><img src="generated/thumbs/nomad.jpg" alt="nomad" width="136" /></a>
