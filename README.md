@@ -17,10 +17,11 @@
 Recent public work, ranked by recent activity. Full grid and feed: **[Project library](https://kylemath.github.io/kyProjects/)**.
 
 <p align="center">
+<a href="https://kylemath.github.io/magicGem/" title="Magic Gems: Geometry, Moments &amp; Mechanics of Magic Squares — Three-paper mathematical monograph, exact verification su…"><img src="generated/thumbs/magicGem.jpg" alt="Magic Gems: Geometry, Moments &amp; Mechanics of Magic Squares" width="136" /></a>
 <a href="https://kylemath.github.io/homePage/" title="homePage — Main homepage for kylemathewson.com and helper scripts"><img src="generated/thumbs/homePage.jpg" alt="homePage" width="136" /></a>
 <a href="https://github.com/kylemath/EEGFound" title="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models — Empirical, psychometric, and white-box mechanistic audit…"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="136" /></a>
+<a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem… — ★2"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://kylemath.github.io/SoccerScores/" title="SoccerScores — U15 Boys EMSA standings, refreshed Saturday evenings"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="136" /></a>
-<a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem… — ★1"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://kylemath.github.io/nehiyoMTB" title="NehiyoMTB Trail Signs — Nehiyawewin (Plains Cree) trail signs for Edmonton area m…"><img src="generated/thumbs/nehiyoMTB.jpg" alt="NehiyoMTB Trail Signs" width="136" /></a>
 <a href="https://kylemath.github.io/kyProjects/" title="kyProjects — Local project launcher and public GitHub showcase with of…"><img src="generated/thumbs/kyProjects.jpg" alt="kyProjects" width="136" /></a>
 <a href="http://kylemath.github.io/quickNotes/" title="QuickNotes — Quick note taking"><img src="generated/thumbs/quickNotes.jpg" alt="QuickNotes" width="136" /></a>
@@ -40,7 +41,6 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 <a href="https://github.com/kylemath/IndependentResearchCourse" title="IndependentResearchCourse — Paperwork and details for independent research students"><img src="generated/thumbs/IndependentResearchCourse.jpg" alt="IndependentResearchCourse" width="136" /></a>
 <a href="https://kylemath.github.io/stroop/" title="Stroop Test Stimulus Sheets — Printable Stroop test stimulus sheet generator with timer…"><img src="generated/thumbs/stroop.jpg" alt="Stroop Test Stimulus Sheets" width="136" /></a>
 <a href="https://kylemath.github.io/imwisaiswim/" title="IMWISAISWIM: I Mean What I Say And I Say What I Mean — A bidirectional philosophy-of-science evaluation framewor…"><img src="generated/thumbs/imwisaiswim.jpg" alt="IMWISAISWIM: I Mean What I Say And I Say What I Mean" width="136" /></a>
-<a href="https://kylemath.github.io/4Square/" title="4Square — Fill the Hole: a Kempe-swap puzzle game about the Four Co…"><img src="generated/thumbs/4Square.jpg" alt="4Square" width="136" /></a>
 </p>
 
 ### Most starred
@@ -55,7 +55,7 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 <a href="https://github.com/kylemath/MoralWordEEG" title="MoralWordEEG — Experiment, Materials, and Analysis code for Moral Word E… — ★5"><img src="generated/thumbs/MoralWordEEG.jpg" alt="MoralWordEEG" width="136" /></a>
 <a href="https://github.com/kylemath/pyoptical" title="pyoptical — Imagent optical imaging interface to MNE loading — ★4"><img src="generated/thumbs/pyoptical.jpg" alt="pyoptical" width="136" /></a>
 <a href="https://kylemath.github.io/webcamHR/" title="webcamHR — P5.js webcam HR — ★4"><img src="generated/thumbs/webcamHR.jpg" alt="webcamHR" width="136" /></a>
-<a href="https://github.com/kylemath/faceoff" title="faceoff — Latent GAN State Brain Surfing — ★4"><img src="generated/thumbs/faceoff.jpg" alt="faceoff" width="136" /></a>
+<a href="https://github.com/kylemath/faceoff" title="faceoff — Latent GAN State Brain Surfing — ★4"><img src="https://opengraph.githubassets.com/1/kylemath/faceoff" alt="faceoff" width="136" /></a>
 <a href="https://github.com/kylemath/MathewsonMatlabTools" title="MathewsonMatlabTools — Toolbox of tricks, gadgets, gizmos, and automated emailers — ★3"><img src="generated/thumbs/MathewsonMatlabTools.jpg" alt="MathewsonMatlabTools" width="136" /></a>
 <a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★3"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
 <a href="https://kylemath.github.io/p5.eegedu/" title="p5.eegedu — A live coding environment in p5 which includes bluetooth… — ★2"><img src="generated/thumbs/p5.eegedu.jpg" alt="p5.eegedu" width="136" /></a>
@@ -64,12 +64,12 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 <a href="https://kylemath.github.io/NumberBlocks" title="NumberBlocks — Number blocks educations kids game — ★2"><img src="generated/thumbs/NumberBlocks.jpg" alt="NumberBlocks" width="136" /></a>
 <a href="https://github.com/kylemath/pyERP" title="pyERP — python ERP framework using MNE structures — ★2"><img src="generated/thumbs/pyERP.jpg" alt="pyERP" width="136" /></a>
 <a href="https://github.com/kylemath/nomad" title="nomad — Near-infrared Optical Montage Automated Design — ★2"><img src="generated/thumbs/nomad.jpg" alt="nomad" width="136" /></a>
+<a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem… — ★2"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://github.com/kylemath/p5.eegedu.art" title="p5.eegedu.art — ★1"><img src="generated/thumbs/p5.eegedu.art.jpg" alt="p5.eegedu.art" width="136" /></a>
 <a href="https://github.com/kylemath/StoryTrees2" title="StoryTrees2 — ★1"><img src="generated/thumbs/StoryTrees2.jpg" alt="StoryTrees2" width="136" /></a>
 <a href="https://github.com/kylemath/Mathewson2009" title="Mathewson2009 — Phase analysis from Mathewson 2009 — ★1"><img src="generated/thumbs/Mathewson2009.jpg" alt="Mathewson2009" width="136" /></a>
 <a href="https://kylemath.github.io/microgptJS" title="MicrogptJS — A web demo of a js port of microgpt — ★1"><img src="generated/thumbs/microgptJS.jpg" alt="MicrogptJS" width="136" /></a>
 <a href="https://soccersim.up.railway.app" title="SoccerSim — Soccer simulator to find optimal positions given random v… — ★1"><img src="generated/thumbs/soccerSim.jpg" alt="SoccerSim" width="136" /></a>
-<a href="https://github.com/kylemath/matlab_video_hr" title="matlab_video_hr — ★1"><img src="generated/thumbs/matlab_video_hr.jpg" alt="matlab_video_hr" width="136" /></a>
 </p>
 
 <div align="center">
