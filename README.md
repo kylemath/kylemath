@@ -39,7 +39,7 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 <a href="https://kylemath.github.io/vision-modeling-course" title="Vision Modeling Course — Vision Modeling Course"><img src="generated/thumbs/vision-modeling-course.jpg" alt="Vision Modeling Course" width="136" /></a>
 <a href="https://kylemath.github.io/FreethrowEEG" title="Free Throw Eeg — This program records your brain activity while shooting f…"><img src="generated/thumbs/FreethrowEEG.jpg" alt="Free Throw Eeg" width="136" /></a>
 <a href="https://github.com/kylemath/MusicVideoGen" title="Music Video Storyboard Studio — Local web studio for turning an audio track into a comple…"><img src="generated/thumbs/MusicVideoGen.jpg" alt="Music Video Storyboard Studio" width="136" /></a>
-<a href="https://github.com/kylemath/IndependentResearchCourse" title="IndependentResearchCourse — Paperwork and details for independent research students"><img src="generated/thumbs/IndependentResearchCourse.jpg" alt="IndependentResearchCourse" width="136" /></a>
+<a href="https://github.com/kylemath/IndependentResearchCourse" title="IndependentResearchCourse — Paperwork and details for independent research students"><img src="https://opengraph.githubassets.com/1/kylemath/IndependentResearchCourse" alt="IndependentResearchCourse" width="136" /></a>
 <a href="https://kylemath.github.io/stroop/" title="Stroop Test Stimulus Sheets — Printable Stroop test stimulus sheet generator with timer…"><img src="generated/thumbs/stroop.jpg" alt="Stroop Test Stimulus Sheets" width="136" /></a>
 </p>
 
@@ -60,7 +60,7 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 <a href="https://kylemath.github.io/cantillate/" title="Cantillate — Cantillation practice for torah reading — ★3"><img src="generated/thumbs/cantillate.jpg" alt="Cantillate" width="136" /></a>
 <a href="https://kylemath.github.io/p5.eegedu/" title="p5.eegedu — A live coding environment in p5 which includes bluetooth… — ★2"><img src="generated/thumbs/p5.eegedu.jpg" alt="p5.eegedu" width="136" /></a>
 <a href="https://kylemath.github.io/StoryTrees3/" title="StoryTrees3 — Story Trees 3 - RAVEN — ★2"><img src="generated/thumbs/StoryTrees3.jpg" alt="StoryTrees3" width="136" /></a>
-<a href="https://kylemath.github.io/WhisperingPines/" title="WhisperingPines — Webcam Responsive AudioVisual Art — ★2"><img src="https://opengraph.githubassets.com/1/kylemath/WhisperingPines" alt="WhisperingPines" width="136" /></a>
+<a href="https://kylemath.github.io/WhisperingPines/" title="WhisperingPines — Webcam Responsive AudioVisual Art — ★2"><img src="generated/thumbs/WhisperingPines.jpg" alt="WhisperingPines" width="136" /></a>
 <a href="https://kylemath.github.io/NumberBlocks" title="NumberBlocks — Number blocks educations kids game — ★2"><img src="generated/thumbs/NumberBlocks.jpg" alt="NumberBlocks" width="136" /></a>
 <a href="https://github.com/kylemath/pyERP" title="pyERP — python ERP framework using MNE structures — ★2"><img src="generated/thumbs/pyERP.jpg" alt="pyERP" width="136" /></a>
 <a href="https://github.com/kylemath/nomad" title="nomad — Near-infrared Optical Montage Automated Design — ★2"><img src="generated/thumbs/nomad.jpg" alt="nomad" width="136" /></a>
