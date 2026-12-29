@@ -18,8 +18,8 @@ Recent public work, ranked by recent activity. Full grid and feed: **[Project li
 
 <p align="center">
 <a href="https://kylemath.github.io/homePage/" title="homePage — Main homepage for kylemathewson.com and helper scripts"><img src="generated/thumbs/homePage.jpg" alt="homePage" width="136" /></a>
-<a href="https://kylemath.github.io/SoccerScores/" title="SoccerScores — U15 Boys EMSA standings, refreshed Saturday evenings"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="136" /></a>
 <a href="https://kylemath.github.io/magicGem/" title="Magic Gems: Geometry, Moments &amp; Mechanics of Magic Squares — Three-paper mathematical monograph, exact verification su…"><img src="generated/thumbs/magicGem.jpg" alt="Magic Gems: Geometry, Moments &amp; Mechanics of Magic Squares" width="136" /></a>
+<a href="https://kylemath.github.io/SoccerScores/" title="SoccerScores — U15 Boys EMSA standings, refreshed Saturday evenings"><img src="generated/thumbs/SoccerScores.jpg" alt="SoccerScores" width="136" /></a>
 <a href="https://github.com/kylemath/EEGFound" title="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models — Empirical, psychometric, and white-box mechanistic audit…"><img src="generated/thumbs/EEGFound.jpg" alt="EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models" width="136" /></a>
 <a href="https://github.com/kylemath/GraphColourDeductiveSolver" title="Deductive Lean 4 Proof of the Four-Colour Theorem — Deductive Lean 4 formalization of the Four-Colour Theorem… — ★2"><img src="generated/thumbs/GraphColourDeductiveSolver.jpg" alt="Deductive Lean 4 Proof of the Four-Colour Theorem" width="136" /></a>
 <a href="https://kylemath.github.io/nehiyoMTB" title="NehiyoMTB Trail Signs — Nehiyawewin (Plains Cree) trail signs for Edmonton area m…"><img src="generated/thumbs/nehiyoMTB.jpg" alt="NehiyoMTB Trail Signs" width="136" /></a>
